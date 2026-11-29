@@ -1,0 +1,43 @@
+name: 🐞 Bug report
+description: Something in Battlecrafter is broken or behaves wrong
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect to see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Join the game as a player
+        2. Walk to the door in the first corridor
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Were you the DM or a player?
+      options:
+        - DM
+        - Player
+        - Both / not sure
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and computer
+      placeholder: Chrome 131 on Windows 11, RTX 3060
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or clip
+      description: Drag images or a short video here. If you have a DIAG report, attach it too.
