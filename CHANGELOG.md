@@ -2,7 +2,7 @@
 
 What changed in Battlecrafter, newest first. Dates are year-month-day.
 
-## 2026-11 — The world comes alive
+## v0.1.0 — 2026-11 — The world comes alive
 
 ### Added
 - **Map Editor** for the DM: build the dungeon from tiles, floor by floor.
