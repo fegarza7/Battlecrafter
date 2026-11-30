@@ -2,6 +2,14 @@
 
 What changed in Battlecrafter, newest first. Dates are year-month-day.
 
+## v0.1.1 — 2026-11-30
+
+### Fixed
+- **Signing up**: a new account now starts logged in. Before, the dashboard opened but creating a campaign failed until you logged out and back in. ([#1](https://github.com/fegarza7/Battlecrafter/issues/1))
+
+### Changed
+- **Logged out after a while**: when your login runs out (4 hours without activity), the website now takes you to the login page and says so, instead of leaving you on a page where nothing works.
+
 ## v0.1.0 — 2026-11 — The world comes alive
 
 ### Added
