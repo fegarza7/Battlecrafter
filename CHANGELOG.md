@@ -2,6 +2,25 @@
 
 What changed in Battlecrafter, newest first. Dates are year-month-day.
 
+## v0.1.2 — 2026-12-02 — Performance Increase
+
+### Added
+- **Settings**: a gear in the top bar opens Settings, for players and the DM. Test what works for you, it's auto saved. (we recommend using a dedicated GPU but you need to enable it via Windows -> Settings -> Display -> Graphics -> Chrome -> Performance GPU.)
+- **Resolution**: draw the world at 240p up to 4K, or at your screen's own resolution. This is the biggest step in framerate, playing at 30fps is very much feasible in any integrated GPU.
+- **Automatic step down (experimental)**: a first visit starts on Balanced. If the frame rate stays low and you have not chosen anything yourself, the game switches to Best performance once and tells you... If you feel like this is affecting your gameplay, leave us a bug report.
+
+### Changed
+- **Less work per frame**: the walls, floors and props of the map are now drawn in a few large groups. This is a huge processor performance increase.
+- **A lighter map**: We rebuilt bad asset models that were high poly into low poly (trees, assets in general).
+- **The ground**: the yard's ground is now one surface where grass, moss, dirt and rock fade into each other. Our compression efforts were causing issues with the textures, it's fixed now.
+- **Sun shadows** are drawn around your camera, within a range. This might look weird if you are flying high as a DM.
+- **Lights** were revamped.
+- **Fewer lights** close to you, this increases performance in integrated GPUs.
+- **Shadows** are now a ShadowMap that redraws only when players or other things move.
+
+### Known limits
+- On a laptop with integrated graphics (we test on an Intel Iris Xe), expect about 30 FPS at full resolution and about 50 at half. Lower the resolution in Settings for a smoother game.
+
 ## v0.1.1 — 2026-11-30
 
 ### Fixed
