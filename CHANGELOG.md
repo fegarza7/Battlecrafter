@@ -2,6 +2,22 @@
 
 What changed in Battlecrafter, newest first. Dates are year-month-day.
 
+## v0.1.5 — 2026-12-06 — Faster first load
+
+The map now shows up much sooner on a first visit.
+
+### Added
+- **Progressive texture loading**: the world appears with lighter textures first and sharpens to full quality while you play, for players and the DM alike.
+
+### Improved
+- **A much smaller first download**: far less has to arrive before the map appears. The full-quality textures follow in the background, at a gentle pace that leaves room for the game itself.
+- **Returning players**: when your browser already has the full-quality textures, the map opens at full quality right away and nothing is downloaded again.
+- **Moving between maps**: when the DM brings the party to a new map, it loads the same way: it appears first and sharpens afterwards.
+- **Project page**: the README now shows real screenshots of the game.
+
+### Good to know
+- A private (Incognito) window keeps very little between visits, so the textures are fetched again each time. Use a normal window for the fastest loads.
+
 ## v0.1.4 — 2026-12-06 — Session handling and stability
 
 Improvements from our first online game.
