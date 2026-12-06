@@ -38,7 +38,7 @@ sun setting over the camp outside.
   open on every screen.
 
 <p align="center">
-  <img src="assets/screenshots/hero.png" alt="A torch-lit dungeon corridor seen over a character's shoulder" width="100%">
+  <img src="assets/screenshots/hero.webp" alt="A torch-lit dungeon corridor seen over a character's shoulder" width="100%">
 </p>
 
 ## 🏰 Features
@@ -46,13 +46,13 @@ sun setting over the camp outside.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/screenshots/dm-view.png" alt="The DM's view of the dungeon with tokens and door toggles"><br>
+      <img src="assets/screenshots/dm-view.webp" alt="The DM placing mages in front of the garrison gate, with the list of actors open"><br>
       <h3>🎲 The DM's table</h3>
       Place monsters and characters anywhere on the map, on any floor. Select them, drag them, roll initiative, or
       take control of one and walk it with WASD. Call every player's camera to a spot with a single key.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/screenshots/map-editor.png" alt="The Map Editor placing dungeon tiles on a grid"><br>
+      <img src="assets/screenshots/map-editor.webp" alt="The Map Editor placing a corridor tile on the grid"><br>
       <h3>🧱 Map Editor</h3>
       Build the dungeon from rooms and corridors, level by level: ground floor, upper floors and the cellars below.
       Change the map in the middle of a session and the players see it change.
@@ -60,26 +60,26 @@ sun setting over the camp outside.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/screenshots/torchlight.png" alt="A character carrying a torch through a dark room"><br>
+      <img src="assets/screenshots/torchlight.webp" alt="A character in a dark chamber lit by a single brazier"><br>
       <h3>🔥 Light and dark</h3>
       Torches, braziers, candles and campfires that flicker and can be lit or put out. Characters carry their own
       torch, with real shadows. Underground stays dark.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/screenshots/day-night.png" alt="The camp at sunset with long shadows"><br>
+      <img src="assets/screenshots/day-night.webp" alt="A forest road in the afternoon sun, with the time-of-day controls at the top"><br>
       <h3>🌅 Day and night</h3>
       The DM sets the hour and the whole table watches the sun go down, with the moon and sky following it.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/screenshots/doors.png" alt="A door swinging open, with the DM's door toggles"><br>
+      <img src="assets/screenshots/doors.webp" alt="The garrison gate at dusk, with the DM's door and light toggles"><br>
       <h3>🚪 Doors, levers and secrets</h3>
       Hinged doors, portcullises, trap doors and secret walls. Open, close or lock them; pull the lever. Every door
       remembers its state between sessions.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/screenshots/first-person.png" alt="First-person view down a dungeon corridor"><br>
+      <img src="assets/screenshots/first-person.webp" alt="A dungeon room seen at eye level: bones on the floor, cobwebs and a brazier"><br>
       <h3>👁️ Through your character's eyes</h3>
       An over-the-shoulder camera that stays out of the walls, and a first-person view one scroll of the wheel away.
     </td>
