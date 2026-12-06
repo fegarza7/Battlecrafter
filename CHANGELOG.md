@@ -2,6 +2,17 @@
 
 What changed in Battlecrafter, newest first. Dates are year-month-day.
 
+## v0.1.4 — 2026-12-06 — Session handling and stability
+
+Improvements from our first online game.
+
+### Improved
+- **Overall session handling improvement**: joining a game, reloading the page and coming back after a short disconnect.
+- **Loading screen**: clearer feedback while a first load is in progress.
+- **Characters**: characters that are changed or removed are kept in step with the game.
+- **DM tools**: small improvements to managing tokens in the camp.
+- **General stability and performance improvements.**
+
 ## v0.1.2 — 2026-12-02 — Performance Increase
 
 ### Added
