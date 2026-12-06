@@ -66,7 +66,7 @@ sun setting over the camp outside.
       torch, with real shadows. Underground stays dark.
     </td>
     <td width="50%" valign="top">
-      <img src="assets/screenshots/day-night.webp" alt="A forest road in the afternoon sun, with the time-of-day controls at the top"><br>
+      <img src="assets/screenshots/day-night.webp" alt="A knight on a forest road in the afternoon sun, with long shadows across the grass"><br>
       <h3>🌅 Day and night</h3>
       The DM sets the hour and the whole table watches the sun go down, with the moon and sky following it.
     </td>
