@@ -2,6 +2,24 @@
 
 What changed in Battlecrafter, newest first. Dates are year-month-day.
 
+## v0.1.6 — 2026-12-07 — Cameras and controls
+
+Changes from our players' feedback after the first online game.
+
+### Added
+- **Camera settings**: the camera can now be changed in the game, under Settings → Camera: the view (over the shoulder or from behind), where it looks, and how it moves when you turn.
+- **Look at your character**: hold **Shift** to free the camera and see your character from any side.
+
+### Improved
+- **First person**: a clearer view for every character; hats, masks and hoods no longer get in the way.
+- **Characters**: sizes and animations were adjusted, so every character fits through doors.
+- **Running**: press **R** to switch between walking and running.
+- **Website**: players now see the Join Game button before the DM starts the game, with a note that the game has not started yet.
+
+### Fixed
+- **Daylight below ground**: the sky no longer shows through gaps and grates in the dungeon.
+- **Characters**: parts of a character no longer disappear near the edge of the screen.
+
 ## v0.1.5 — 2026-12-06 — Faster first load
 
 The map now shows up much sooner on a first visit.
